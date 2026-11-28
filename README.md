@@ -1,10 +1,6 @@
 <h1 align="center">Hi 👋, I'm Marzan Husain</h1>
 <h3 align="center">Software Engineering Student | Competitive Programmer | Full-Stack Developer</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=marzanhusn&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/marzanhusn?label=Followers&style=flat" alt="Followers" />
-</p>
 
 ---
 
