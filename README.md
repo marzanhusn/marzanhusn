@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="./assets/hero.svg?v=1" alt="Marzan Husain — Software Engineering Student | Competitive Programmer | Full-Stack Developer" width="100%" />
+  <img src="./hero.svg?v=2" alt="Marzan Husain — Software Engineering Student | Competitive Programmer | Full-Stack Developer" width="100%" />
 </p>
 <p align="center">
-  <img src="./assets/about-life.svg?v=1" alt="About Marzan" width="100%" />
+  <img src="./about-life.svg?v=2" alt="About Marzan" width="100%" />
 </p>
 <p align="center">
-  <img src="./assets/stack.svg?v=1" alt="Tech stack" width="100%" />
+  <img src="./stack.svg?v=2" alt="Tech stack" width="100%" />
 </p>
 
 ## 🚀 Projects
@@ -20,10 +20,10 @@
 | [VitalLink](https://github.com/hirokroyrupam/VitalLink) | Software architecture & design patterns project | `Java` |
 
 <p align="center">
-  <img src="./assets/id-dashboard.svg?v=1" alt="GitHub ID dashboard with dated metrics" width="100%" />
+  <img src="./id-dashboard.svg?v=2" alt="GitHub ID dashboard with dated metrics" width="100%" />
 </p>
 <p align="center">
-  <img src="./assets/connect.svg?v=1" alt="Connect with Marzan" width="100%" />
+  <img src="./connect.svg?v=2" alt="Connect with Marzan" width="100%" />
 </p>
 
 <p align="center">
