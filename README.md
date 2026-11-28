@@ -66,13 +66,11 @@ I am a **Software Engineering Student** at Metropolitan University, Sylhet, Bang
 
 ---
 
-## 🚀 Featured Projects
-
+## IN PROGRESS
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | 🚀 **HireHobe** | Community-driven service and emergency aid platform with AJAX booking and RBAC. | `PHP (OOP)` `MySQL` `Bootstrap` `Fetch API` |
-| 🏨 **Small Shop Inventory** | POS system for local shops with real-time stock tracking and analytics. | `PHP` `MySQL` `Chart.js` |
-| 🧠 **Tree Fall Detection (Research)** | AI/ML research concept to detect tree falls on power lines using sensors. | `Python` `ML` `IoT` |
+
 
 ---
 
