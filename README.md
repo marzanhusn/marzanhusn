@@ -13,8 +13,6 @@
 | Project | What it is | Tech |
 |---------|------------|------|
 | **HireHobe** | Community-driven service and emergency aid platform with AJAX booking and RBAC | `PHP (OOP)` `MySQL` `Bootstrap` `Fetch API` |
-| **Small Shop Inventory** | POS system for local shops with real-time stock tracking and analytics | `PHP` `MySQL` `Chart.js` |
-| **Tree Fall Detection** (research) | AI/ML research concept to detect tree falls on power lines using sensors | `Python` `ML` `IoT` |
 | [chronos-todo](https://github.com/marzanhusn/chronos-todo) | A unique to-do app for daily life | `JavaScript` |
 | [newsportal-managenment-system](https://github.com/marzanhusn/newsportal-managenment-system) | News management system with users and authors who post | `Python` |
 | [VitalLink](https://github.com/hirokroyrupam/VitalLink) | Software architecture & design patterns project | `Java` |
