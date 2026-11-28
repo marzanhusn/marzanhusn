@@ -22,6 +22,6 @@ I am a **Software Engineering Student** at Metropolitan University, Sylhet, Bang
 
 
 ### 📫 How to reach me:
-- **LinkedIn:** [Marzan Husain](www.linkedin.com/in/marzanhusain)
+- **LinkedIn:** [Marzan Husain](https://www.linkedin.com/in/marzanhusain/)
 - **Codeforces:** [Your Codeforces Profile](https://codeforces.com/profile/Marzanhusain)
 - **Email:** marzanhusaindash@gmail.com
