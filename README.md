@@ -1,28 +1,20 @@
-# Hi there, I'm Marzan Husain 👋
-### Software Engineering Student | Competitive Programmer | Building Secure Web Apps
+# Hi there, I'm Marzan Husain! 
 
-## 🚀 Featured Engineering Projects
+I am a **Software Engineering Student** at Metropolitan University, Sylhet, Bangladesh. I am passionate about building secure, scalable web applications and solving complex algorithmic problems. Currently exploring the intersection of **Software Engineering** and **Data-Driven Research**.
 
-| Project | Description | Tech Stack | Repository |
-| :--- | :--- | :--- | :--- |
-| 🚀 **HireHobe** | A community help & emergency blood donation platform. Features RBAC, AJAX booking, and secure file uploads. | PHP (OOP) · MySQL · Bootstrap · JavaScript |
+### 🚀 What I'm currently working on:
+- 🔭 Building **HireHobe**, a community-driven service and emergency aid platform using PHP (OOP) and MySQL.
+- 🌱 Learning **Backend Frameworks** and advanced **Database Architecture**.
+- 🎯 Sharpening my problem-solving skills on Codeforces.
 
-## 🛠️ Technology Arsenals & Competencies
-
-| Category | Technologies |
-| :--- | :--- |
-| **Backend & Database** | PHP (OOP) · MySQL (PDO) · Python · Java |
-| **Frontend & Web** | HTML5 · CSS3 · Bootstrap 5 · JavaScript (Fetch API) |
-| **Competitive Programming** | C++ · Data Structures & Algorithms · [Codeforces (300+ solved)](YOUR_CF_LINK) |
-| **Tools & DevOps** | Git · GitHub · VS Code · Figma (UI/UX) |
-
-## 🏆 Achievements & Activities
-- **General Member** at Metropolitan University Research Society (MURS).
-- **Organizing Team Member** for MU SWE Innovation Fest 2026 (IMUJPC).
-- Successfully completed the **Research 360° 2.0** program.
+### 💻 Tech Stack & Tools:
+- **Languages:** Python, Java, PHP, JavaScript, SQL
+- **Frontend:** HTML5, CSS3, Bootstrap 5
+- **Backend & Database:** PHP (OOP), MySQL (PDO)
+- **Concepts:** Data Structures & Algorithms, Object-Oriented Programming, UI/UX Fundamentals
+- **Tools:** Git, GitHub, VS Code, Figma
 
 
-⚡ *"Building Intelligent Software Solutions — Driven by Curiosity, Strategy & Precision."*
 
 
 ### 📫 How to reach me:
