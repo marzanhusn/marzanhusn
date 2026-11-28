@@ -12,8 +12,7 @@
 
 | Project | What it is | Tech |
 |---------|------------|------|
-| **HireHobe** | Community-driven service and emergency aid platform with AJAX booking and RBAC | `PHP (OOP)` `MySQL` `JavaScript ` ``Html` `CSS` |
-
+| **HireHobe** | Community-driven service and emergency aid platform with AJAX booking and RBAC | `PHP (OOP)` `MySQL` `JavaScript` `HTML` `CSS` |
 | [chronos-todo](https://github.com/marzanhusn/chronos-todo) | A unique to-do app for daily life | `JavaScript` |
 | [newsportal-managenment-system](https://github.com/marzanhusn/newsportal-managenment-system) | News management system with users and authors who post | `Python` |
 | [VitalLink](https://github.com/hirokroyrupam/VitalLink) | Software architecture & design patterns project | `Java` |
