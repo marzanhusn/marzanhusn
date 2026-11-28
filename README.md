@@ -12,9 +12,7 @@ I am a **Software Engineering Student** at Metropolitan University, Sylhet, Bang
 - **Frontend:** HTML5, CSS3, Bootstrap 5
 - **Backend & Database:** PHP (OOP), MySQL (PDO)
 - **Concepts:** Data Structures & Algorithms, Object-Oriented Programming, UI/UX Fundamentals
-- **Tools:** Git, GitHub, VS Code, Figma
-
-
+- **Tools:** Git, GitHub, VS Code, Figma, Wordpress
 
 
 ### 📫 How to reach me:
