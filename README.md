@@ -1,4 +1,4 @@
-# Hi there, I'm Marzan Husain! 👋
+# Hi there, I'm Marzan Husain! 
 
 I am a **Software Engineering Student** at Metropolitan University, Sylhet, Bangladesh. I am passionate about building secure, scalable web applications and solving complex algorithmic problems. Currently exploring the intersection of **Software Engineering** and **Data-Driven Research**.
 
@@ -14,10 +14,6 @@ I am a **Software Engineering Student** at Metropolitan University, Sylhet, Bang
 - **Concepts:** Data Structures & Algorithms, Object-Oriented Programming, UI/UX Fundamentals
 - **Tools:** Git, GitHub, VS Code, Figma
 
-### 🏆 Achievements & Activities:
-- Solved **300+** algorithmic problems on competitive programming platforms.
-- **General Member** at Metropolitan University Research Society (MURS).
-- **Organizing Team Member** for the MU SWE Innovation Fest 2026 (Intra-MU Junior Programming Contest).
 
 
 
