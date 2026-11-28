@@ -1,7 +1,9 @@
 <p align="center">
   <img src="./hero.svg?v=2" alt="Marzan Husain — Software Engineering Student | Competitive Programmer | Full-Stack Developer" width="100%" />
 </p>
-
+<p align="center">
+  <img src="./about-life.svg?v=2" alt="About Marzan" width="100%" />
+</p>
 <p align="center">
   <img src="./stack.svg?v=2" alt="Tech stack" width="100%" />
 </p>
@@ -10,11 +12,18 @@
 
 | Project | What it is | Tech |
 |---------|------------|------|
-| **HireHobe** | Community-driven service and emergency aid platform with AJAX booking and RBAC | `PHP (OOP)` `MySQL` `Bootstrap` `Fetch API` |
+| **HireHobe** | Community-driven service and emergency aid platform with AJAX booking and RBAC | `PHP (OOP)` `MySQL` `JavaScript ` ``Html` `CSS` |
+
 | [chronos-todo](https://github.com/marzanhusn/chronos-todo) | A unique to-do app for daily life | `JavaScript` |
 | [newsportal-managenment-system](https://github.com/marzanhusn/newsportal-managenment-system) | News management system with users and authors who post | `Python` |
 | [VitalLink](https://github.com/hirokroyrupam/VitalLink) | Software architecture & design patterns project | `Java` |
 
+<p align="center">
+  <img src="./id-dashboard.svg?v=2" alt="GitHub ID dashboard with dated metrics" width="100%" />
+</p>
+<p align="center">
+  <img src="./connect.svg?v=2" alt="Connect with Marzan" width="100%" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/marzanhusain/"><img src="https://img.shields.io/badge/LinkedIn-247bff?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
