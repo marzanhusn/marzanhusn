@@ -19,10 +19,9 @@ I am a **Software Engineering Student** at Metropolitan University, Sylhet, Bang
 - **General Member** at Metropolitan University Research Society (MURS).
 - **Organizing Team Member** for the MU SWE Innovation Fest 2026 (Intra-MU Junior Programming Contest).
 
-### 📊 GitHub Stats:
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical)
+
 
 ### 📫 How to reach me:
 - **LinkedIn:** [Marzan Husain](www.linkedin.com/in/marzanhusain)
-- **Codeforces:** [Your Codeforces Profile]([CODEFORCES_LINK_HERE](https://codeforces.com/profile/Marzanhusain))
+- **Codeforces:** [Your Codeforces Profile](https://codeforces.com/profile/Marzanhusain)
 - **Email:** marzanhusaindash@gmail.com
