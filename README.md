@@ -13,10 +13,11 @@
 | Project | What it is | Tech |
 |---------|------------|------|
 | **[VitalLink](https://github.com/hirokroyrupam/VitalLink)** | Software architecture & design patterns project | `Java` |
-| **[newsportal-management-system](https://github.com/marzanhusn/newsportal-managenment-system)** | News portal with users and authors | `Python` |
-| **[chronos-todo](https://github.com/marzanhusn/chronos-todo)** | To-do app for daily planning | `JavaScript` |
+| **[SeatWise](https://github.com/hirokroyrupam/SeatWise)** · [my branch](https://github.com/hirokroyrupam/SeatWise/tree/Marzan-Husain-(242-134-010)) | Software Verification & Testing Lab project (campus event registration) | `Java` `HTML` `Spring Boot` |
+| **[newsportal-management-system](https://github.com/marzanhusn/newsportal-managenment-system)** | News portal with users and authors | `Python` `MySQL` |
+| **[chronos-todo](https://github.com/marzanhusn/chronos-todo)** | To-do app for daily planning | `JavaScript` `HTML` `CSS` |
 | **[HireHobe](https://github.com/marzanhusn/hirehobe)** | Community help platform — Helpers list services, Seekers book slots, neighbours post urgent hire requests. Live demo: [marzanhusn.github.io/hirehobe] | `PHP (OOP)` `MySQL` `JavaScript` `HTML` `CSS` |
-| **[SeatWise](https://github.com/hirokroyrupam/SeatWise)** · [my branch](https://github.com/hirokroyrupam/SeatWise/tree/Marzan-Husain-(242-134-010)) | Software Verification & Testing Lab project (campus event registration) | `Java` `Spring Boot` |
+
 <br>
 
 <p align="center">
