@@ -9,7 +9,7 @@
 </p>
 
 
-## Project In Progress
+## In Progress
 | Project | What it is | Tech |
 |---------|------------|------|
 | **[VitalLink](https://github.com/hirokroyrupam/VitalLink)** | Software architecture & design patterns project | `Java` |
